@@ -12,7 +12,7 @@ You can deploy this static site using GitHub Pages, Vercel, or Netlify. Upload t
 
 ## Before publishing
 - Confirm project statuses and replace any GitHub profile links with direct repository links when available.
-- Add a professional email address and LinkedIn URL if you want them public.
+- Update the public email and WhatsApp contact links if they change.
 - Add a resume PDF if you want a Download CV button.
 - Update the title, description and Open Graph metadata if your positioning changes.
 
