@@ -1639,7 +1639,7 @@ footer p {
 }
 
 .project-screenshot img {
-    object-fit: contain;
+    object-fit: cover;
     background: #0b0d12
 }
 
