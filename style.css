@@ -1639,7 +1639,11 @@ footer p {
 }
 
 .project-screenshot img {
+<<<<<<< HEAD
     object-fit: contain;
+=======
+    object-fit: cover;
+>>>>>>> 6f742f43a5b28cff390f255bdda94f100e661c39
     background: #0b0d12
 }
 
@@ -2305,6 +2309,7 @@ footer p {
         transform: translateY(-18px) rotate(2deg)
     }
 }
+<<<<<<< HEAD
 
 .hero-actions,
 .contact-actions {
@@ -2586,3 +2591,5 @@ footer p {
         justify-content: center;
     }
 }
+=======
+>>>>>>> 6f742f43a5b28cff390f255bdda94f100e661c39
